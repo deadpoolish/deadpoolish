@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="URL_DE_TU_BANNER" width="100%">
+<img src="https://i.pinimg.com/736x/d1/86/86/d1868691e4f87639312ec4d30619c8f3.jpg" width="100%">
 
-# 🥀 HEY, I'M STEF!
+#  HEY, I'M STEF!
 
 *welcome to my little corner of the internet.*
 
